@@ -1,0 +1,35 @@
+
+# Data Processing
+pandas
+numpy
+
+# Data Visualization
+matplotlib
+seaborn
+plotly
+
+# Database Connectivity
+sqlalchemy
+psycopg2-binary
+
+# Statistical Analysis
+scipy
+statsmodels
+
+# Machine Learning
+scikit-learn
+xgboost
+shap
+
+# Streamlit Application
+streamlit
+
+# Configuration
+python-dotenv
+
+# Testing
+pytest
+
+# Jupyter Notebook
+jupyter
+ipykernel
